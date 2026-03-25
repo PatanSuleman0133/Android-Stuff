@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".practice.ScrollView">
+
+        <Toolbar
+            android:id="@+id/header"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/dark_green"
+            android:padding="@dimen/_10dp"
+            app:layout_constraintBottom_toTopOf="@+id/card"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@+id/back_icon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:clickable="true"
+                android:src="@drawable/back_arrow" />
+
+            <TextView
+                android:id="@+id/heading"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom|center_horizontal"
+                android:layout_marginBottom="@dimen/_15dp"
+                android:fontFamily="@font/gotham_rounded_medium"
+                android:letterSpacing="0.02"
+                android:lineHeight="@dimen/_17dp"
+                android:singleLine="true"
+                android:text="Scrollview Practice"
+                android:textAllCaps="true"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_16sp"
+                android:textStyle="bold" />
+        </Toolbar>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/card"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_0dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/header">
+            <ImageView
+                android:id="@+id/et_bgImage"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/refer_bg"
+                android:adjustViewBounds="true"
+                android:scaleType="fitXY"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+
+                />
+
+            <ScrollView
+                android:id="@+id/scroll_view"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_0dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/main_card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="@dimen/_15sp"
+                    android:paddingBottom="40dp"
+
+                    >
+
+                    <TextView
+                        android:id="@+id/et_earning"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/gotham_rounded_medium"
+                        android:letterSpacing="0.02"
+                        android:text="Earning"
+                        android:textAllCaps="false"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/_30sp"
+                        android:textStyle="bold"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toTopOf="@+id/et_extra_cash"
+                        />
+
+                    <TextView
+                        android:id="@+id/et_extra_cash"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:letterSpacing="0.02"
+                        android:lineHeight="55dp"
+                        android:text="extra cash"
+                        android:textAllCaps="true"
+                        android:textColor="@color/white"
+                        android:textSize="50sp"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/gotham_rounded_medium"
+                        app:layout_constraintStart_toStartOf="@+id/et_earning"
+                        app:layout_constraintTop_toBottomOf="@+id/et_earning"
+                        app:layout_constraintBottom_toTopOf="@+id/et_isEasy"
+                        />
+                    <TextView
+                        android:id="@+id/et_isEasy"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="is Easy !"
+                        android:textStyle="bold"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/_25sp"
+                        android:fontFamily="@font/gotham_rounded_medium"
+                        app:layout_constraintEnd_toEndOf="@+id/et_extra_cash"
+                        app:layout_constraintTop_toBottomOf="@+id/et_extra_cash"
+                        app:layout_constraintBottom_toTopOf="@id/et_image"
+                        />
+                   <ImageView
+                       android:id="@+id/et_image"
+                       android:layout_width="wrap_content"
+                       android:layout_height="wrap_content"
+                       android:src="@drawable/refer_with_hand"
+                       android:adjustViewBounds="true"
+                       app:layout_constraintTop_toBottomOf="@+id/et_isEasy"
+                       app:layout_constraintStart_toStartOf="parent"
+                       app:layout_constraintEnd_toEndOf="parent"
+                       app:layout_constraintBottom_toTopOf="@id/et_form"
+                       />
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@+id/et_form"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/demoplate"
+                        android:padding="@dimen/_15sp"
+                        android:elevation="@dimen/_20dp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/et_image"
+                        app:layout_constraintBottom_toBottomOf="parent"
+
+
+                        >
+                        <TextView
+                            android:id="@+id/et_textOne"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Let your contact list earn you rewards."
+                            android:textSize="@dimen/_25sp"
+                            android:textColor="@android:color/holo_orange_dark"
+                            android:fontFamily="@font/gotham_rounded_medium"
+                            android:textStyle="bold"
+                            android:textAllCaps="false"
+                            android:letterSpacing="0.02"
+                            android:lineHeight="@dimen/_28sp"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            />
+
+                        <TextView
+                            android:id="@+id/et_textTwo"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="It's Easy to Earn $500 in just 3 steps:"
+                            android:textAllCaps="false"
+                            android:textSize="@dimen/_15sp"
+                            android:textStyle="bold"
+                            android:fontFamily="@font/gotham_rounded_medium"
+                            android:letterSpacing="0.02"
+                            android:lineHeight="@dimen/_17sp"
+                            android:textColor="@color/dark_green"
+                            app:layout_constraintTop_toBottomOf="@+id/et_textOne"
+                            app:layout_constraintStart_toStartOf="parent"
+                            />
+                        
+                        <TextView
+                            android:id="@+id/et_step1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" 
+                            android:text="1. Copy your unique link"
+
+                            android:textAllCaps="false"
+                            android:textSize="@dimen/_15sp"
+                            android:textStyle="bold"
+                            android:fontFamily="@font/gotham_rounded_medium"
+                            android:letterSpacing="0.02"
+                            android:lineHeight="@dimen/_17sp"
+                            android:textColor="@color/dark_green"
+
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@+id/et_textTwo"
+                            />
+                        
+                        
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@+id/step1_card"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_10dp"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@+id/et_step1"
+                            
+                            >
+                           <TextView
+                               android:id="@+id/copy_link"
+                               android:layout_width="@dimen/_0dp"
+                               android:layout_height="40dp"
+                               android:background="@drawable/linkcopyplate"
+                               app:layout_constraintStart_toStartOf="parent"
+                               app:layout_constraintTop_toTopOf="parent"
+                               app:layout_constraintBottom_toBottomOf="parent"
+                               app:layout_constraintEnd_toStartOf="@+id/copy"
+                               android:layout_marginRight="@dimen/_10dp"
+                            />
+                            <ImageView
+                                android:id="@+id/copy"
+                                android:layout_width="wrap_content"
+                                android:layout_height="40dp"
+                                android:src="@drawable/ic_copy"
+                                android:adjustViewBounds="true"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                        <TextView
+                            android:id="@+id/et_step2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_10dp"
+
+                            android:textAllCaps="false"
+                            android:textSize="@dimen/_15sp"
+                            android:textStyle="bold"
+                            android:fontFamily="@font/gotham_rounded_medium"
+                            android:letterSpacing="0.02"
+                            android:lineHeight="@dimen/_17dp"
+                            android:textColor="@color/dark_green"
+
+                            android:text="2. Share the link with your family,friends and contacts."
+
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintTop_toBottomOf="@+id/step1_card"
+                            />
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@+id/step2_card"
+                            android:layout_width="@dimen/_0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_10dp"
+
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintTop_toBottomOf="@+id/et_step2"
+                            >
+
+                          <ImageView
+                              android:id="@+id/whatsapp"
+                              android:layout_width="80dp"
+                              android:layout_height="wrap_content"
+                              android:src="@drawable/ic_whatsapp"
+                              android:adjustViewBounds="true"
+                              android:clickable="true"
+                              app:layout_constraintBottom_toBottomOf="parent"
+                              app:layout_constraintEnd_toStartOf="@id/fb"
+                              app:layout_constraintHorizontal_chainStyle="spread"
+                              app:layout_constraintHorizontal_weight="2"
+                              app:layout_constraintStart_toStartOf="parent"
+                              app:layout_constraintTop_toTopOf="parent"
+                              tools:layout_constraintLeft_creator="1"
+                              tools:layout_constraintRight_creator="1"
+
+                              />
+                            <ImageView
+                                android:id="@+id/fb"
+                                android:layout_width="80dp"
+                                android:layout_height="wrap_content"
+                                android:adjustViewBounds="true"
+                                android:clickable="true"
+                                android:src="@drawable/ic_fb"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintEnd_toStartOf="@+id/mail"
+                                app:layout_constraintStart_toEndOf="@+id/whatsapp"
+                                app:layout_constraintHorizontal_weight="2"
+                                app:layout_constraintLeft_creator="1"
+                                />
+                            <ImageView
+                                android:id="@+id/mail"
+                                android:layout_width="80dp"
+                                android:layout_height="wrap_content"
+                                android:src="@drawable/ic_email"
+                                android:clickable="true"
+                                android:adjustViewBounds="true"
+                                app:layout_constraintHorizontal_weight="2"
+                                app:layout_constraintRight_creator="1"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintEnd_toStartOf="@+id/sms"
+                                app:layout_constraintStart_toEndOf="@+id/fb"
+                                />
+                            <ImageView
+                                android:id="@+id/sms"
+                                android:layout_width="80dp"
+                                android:layout_height="wrap_content"
+                                android:src="@drawable/ic_sms"
+                                android:clickable="true"
+                                android:adjustViewBounds="true"
+                                app:layout_constraintStart_toEndOf="@+id/mail"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintHorizontal_weight="2"
+                                app:layout_constraintRight_creator="1"
+                                />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                        <TextView
+                            android:id="@+id/et_step3"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+
+                            android:layout_marginTop="@dimen/_10dp"
+                            android:textAllCaps="false"
+                            android:textSize="@dimen/_15sp"
+                            android:textStyle="bold"
+                            android:fontFamily="@font/gotham_rounded_medium"
+                            android:letterSpacing="0.02"
+                            android:lineHeight="@dimen/_17sp"
+                            android:textColor="@color/dark_green"
+
+                            android:text="3. You are rewarded $500 when each of them Signup for mmg  \n ... And they are rewarded $500 too!."
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@+id/step2_card"
+                            />
+
+                        <TextView
+                            android:id="@+id/et_step4"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+
+                            android:layout_marginTop="@dimen/_30dp"
+                            android:textAllCaps="false"
+                            android:textSize="@dimen/_15sp"
+                            android:textStyle="bold"
+                            android:fontFamily="@font/gotham_rounded_medium"
+                            android:letterSpacing="0.02"
+                            android:lineHeight="@dimen/_17sp"
+                            android:textColor="@color/dark_green"
+                            android:text="The more persons you REFER the more you EARN."
+
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@+id/et_step3"
+
+                            />
+
+                        <TextView
+                            android:id="@+id/et_step5"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Share the joy of being the part of mmg family!"
+                            android:layout_marginTop="@dimen/_30dp"
+                            android:textAllCaps="false"
+                            android:textSize="@dimen/_15sp"
+                            android:textStyle="bold"
+                            android:fontFamily="@font/gotham_rounded_medium"
+                            android:letterSpacing="0.02"
+                            android:lineHeight="@dimen/_17sp"
+                            android:textColor="@color/dark_green"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@+id/et_step4"
+                            />
+
+                        <TextView
+                            android:id="@+id/terms"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Terms and Conditions."
+                            android:layout_marginTop="@dimen/_10dp"
+                            android:clickable="true"
+                            android:textAllCaps="false"
+                            android:textSize="@dimen/_15sp"
+                            android:textStyle="bold"
+                            android:fontFamily="@font/gotham_rounded_medium"
+                            android:letterSpacing="0.02"
+                            android:lineHeight="@dimen/_17sp"
+                            android:textColor="@color/dark_green"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@+id/et_step5"
+
+                            />
+                        <TextView
+                            android:id="@+id/faqs"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="FAQ's"
+                            android:layout_marginTop="@dimen/_10dp"
+                            android:clickable="true"
+                            android:textAllCaps="false"
+                            android:textSize="@dimen/_15sp"
+                            android:textStyle="bold"
+                            android:fontFamily="@font/gotham_rounded_medium"
+                            android:letterSpacing="0.02"
+                            android:lineHeight="@dimen/_17sp"
+                            android:textColor="@color/dark_green"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@+id/terms"
+                            />
+
+
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </ScrollView>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

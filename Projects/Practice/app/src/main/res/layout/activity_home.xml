@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    tools:context=".firebaseauth.HomeActivity">
+    <TextView
+        android:id="@+id/welcomeTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:fontFamily="serif"
+        android:text="@string/home"
+        android:textSize="18sp" />
+
+    <Button
+        android:id="@+id/logoutButton"
+        android:layout_marginTop="10sp"
+        android:layout_width="180sp"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/red"
+        android:fontFamily="serif"
+        android:textStyle="bold"
+        android:text="@string/logout" />
+    <Button
+        android:id="@+id/crashButton"
+        android:layout_marginTop="10sp"
+        android:layout_width="180sp"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/light_blue"
+        android:fontFamily="serif"
+        android:textStyle="bold"
+        android:text="@string/crashbtn" />
+
+</LinearLayout>

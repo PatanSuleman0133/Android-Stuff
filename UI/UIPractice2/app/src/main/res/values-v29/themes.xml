@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Base.Theme.UIPractice2" parent="Theme.Material3.DynamicColors.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/pink</item>
+        <item name="colorOnPrimary">@color/green</item>
+        <item name="colorSecondary">@color/blue</item>
+        <item name="colorAccent">@color/orange</item>
+
+
+        <item name="android:forceDarkAllowed">false</item>
+
+    </style>
+</resources>

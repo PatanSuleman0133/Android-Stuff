@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Poc7_jetpack</string>
+    <string name="user_data">User Data</string>
+    <string name="Switch_theme">Switch Theme</string>
+    <string name="Dark_theme">Dark Theme</string>
+    <string name="Ligth_theme">Light Theme</string>
+    <string name="error_fetch_user">Error fetching users</string>
+    <string name="go_to_userslist">Go to User List</string>
+    <string name="Heading">Jetpack Compose</string>
+    <string name="Content">Fetched using Retrofit and stored in Room database</string>
+    <string name="Content2">Displayed using paging and custom theme</string>
+    <string name="thirdScreen">Third Screen</string>
+    <string name="enter_text">Enter text here</string>
+    <string name="no_data">No Data</string>
+</resources>

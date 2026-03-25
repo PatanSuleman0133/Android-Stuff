@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <dimen name="margin_1">1dp</dimen>
+    <dimen name="margin_10">10dp</dimen>
+    <dimen name="margin_15">15dp</dimen>
+    <dimen name="margin_16">16dp</dimen>
+
+    <dimen name="_10sp">10sp</dimen>
+    <dimen name="_11sp">11sp</dimen>
+    <dimen name="_12sp">12sp</dimen>
+    <dimen name="_13sp">13sp</dimen>
+    <dimen name="_14sp">14sp</dimen>
+    <dimen name="_15sp">15sp</dimen>
+    <dimen name="_16sp">16sp</dimen>
+    <dimen name="_17sp">17sp</dimen>
+    <dimen name="_18sp">18sp</dimen>
+
+    <dimen name="_19sp">19sp</dimen>
+    <dimen name="_20sp">20sp</dimen>
+    <dimen name="_21sp">21sp</dimen>
+    <dimen name="_220sp">22sp</dimen>
+
+    <dimen name="_23sp">23sp</dimen>
+    <dimen name="_24sp">23sp</dimen>
+    <dimen name="_25sp">24sp</dimen>
+    <dimen name="_26sp">25sp</dimen>
+    <dimen name="_27sp">26sp</dimen>
+    <dimen name="_28sp">27sp</dimen>
+
+
+
+
+
+</resources>

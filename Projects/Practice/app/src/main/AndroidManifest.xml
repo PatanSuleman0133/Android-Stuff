@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- internet -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- notifications -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" /> <!-- camera -->
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <uses-feature android:name="android.hardware.camera" /> <!-- local storage to store pics -->
+    <!-- <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/> -->
+    <!-- <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/> -->
+    <!-- For devices running Android 10 (API 29) or above -->
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Practice"
+        tools:targetApi="31">
+        <activity
+            android:name=".security.SecurityActivity"
+            android:exported="false" />
+        <activity
+            android:name=".camera.CameraActivity"
+            android:exported="false" />
+        <activity
+            android:name=".animations.AnimationActivity"
+            android:exported="false" />
+
+        <service
+            android:name=".firebasefcm.MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <activity
+            android:name=".firebaseauth.HomeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".firebaseauth.LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".firebaseauth.RegistrationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".workmanager.WorkManagerActivity"
+            android:exported="false" />
+        <activity
+            android:name=".toolbar.ToolbarActivity2"
+            android:exported="false" />
+        <activity
+            android:name=".toolbar.ToolbarActivity1"
+            android:exported="false" />
+        <activity
+            android:name=".retrofit.ApiActivity"
+            android:exported="false" />
+        <activity
+            android:name=".tabnavigation.TabActivity"
+            android:exported="false"
+            android:label="@string/title_activity_tab"
+            android:theme="@style/Theme.Practice.NoActionBar" />
+        <activity
+            android:name=".sidenavigation.DrawNavActivity"
+            android:exported="false"
+            android:label="@string/title_activity_draw_nav"
+            android:theme="@style/Theme.Practice.NoActionBar" />
+        <activity
+            android:name=".bottomtab.BottomTabNavActivity"
+            android:exported="false"
+            android:label="@string/title_activity_bottom_tab_nav" />
+        <activity
+            android:name=".fragments.FragmentsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".recyclerview.recyclerViewActivity"
+            android:exported="false" />
+        <activity
+            android:name=".buttons.SecondActivity"
+            android:exported="false" />
+        <activity
+            android:name=".StartActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

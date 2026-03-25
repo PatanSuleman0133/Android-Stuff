@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".rim.RIMpa2">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/mainCard"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:paddingBottom="@dimen/_10dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/headerBar"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:background="@color/transperant"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@+id/backIcon"
+                android:layout_width="@dimen/_24dp"
+                android:layout_height="@dimen/_24dp"
+                android:background="@color/transperant"
+                android:clickable="true"
+                android:focusable="true"
+                android:src="@drawable/rim_back" />
+
+            <TextView
+                android:id="@+id/headerTitle"
+                android:layout_width="308dp"
+                android:layout_height="@dimen/_28dp"
+                android:layout_gravity="center_horizontal|center_vertical"
+                android:clickable="false"
+                android:focusable="false"
+                android:fontFamily="@font/roboto_regular"
+                android:lineHeight="@dimen/_28sp"
+                android:text="Setup"
+                android:textAllCaps="false"
+                android:textColor="@color/headercolor"
+                android:textFontWeight="400"
+                android:textSize="@dimen/_22sp" />
+
+            <ImageView
+                android:id="@+id/profileIcon"
+                android:layout_width="@dimen/_24dp"
+                android:layout_height="@dimen/_24dp"
+                android:layout_gravity="end|center_vertical"
+                android:layout_marginEnd="@dimen/_25dp"
+                android:background="@color/transperant"
+                android:clickable="true"
+                android:focusable="true"
+                android:src="@drawable/rim_user" />
+        </androidx.appcompat.widget.Toolbar>
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/flightPathCard"
+            android:layout_width="match_parent"
+            android:layout_height="142dp"
+            android:layout_marginTop="@dimen/_20dp"
+            android:layout_marginStart="@dimen/_16dp"
+            android:layout_marginEnd="@dimen/_16dp"
+            android:background="@drawable/rim_cardone"
+            android:paddingStart="@dimen/_16dp"
+            android:paddingTop="@dimen/_24dp"
+            android:paddingEnd="@dimen/_16dp"
+            android:paddingBottom="@dimen/_24dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/headerBar">
+
+            <TextView
+                android:id="@+id/flightPath"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:clickable="false"
+                android:focusable="false"
+                android:fontFamily="@font/roboto_bold"
+                android:letterSpacing="0.05"
+                android:lineHeight="@dimen/_20sp"
+                android:text="Flight Path"
+                android:textAllCaps="false"
+                android:textColor="@color/headingclr"
+                android:textSize="@dimen/_17sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/selectFlightBtn"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:background="@drawable/rim_cardtwo"
+                android:clickable="true"
+                android:focusable="true"
+                android:fontFamily="@font/roboto_medium"
+                android:text="Select flight path"
+                android:textAllCaps="false"
+                android:textColor="@color/primary"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/aircraftDetailsCard"
+            android:layout_width="match_parent"
+            android:layout_height="340dp"
+            android:layout_marginBottom="@dimen/_20dp"
+            android:layout_marginEnd="@dimen/_16dp"
+            android:layout_marginStart="@dimen/_16dp"
+            android:background="@drawable/rim_cardone"
+            android:paddingStart="@dimen/_16dp"
+            android:paddingTop="@dimen/_24dp"
+            android:paddingEnd="@dimen/_16dp"
+            android:paddingBottom="@dimen/_24dp"
+            app:layout_constraintBottom_toTopOf="@+id/buttonContainer"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+
+            >
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="94dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <TextView
+                    android:id="@+id/aircraftDetails"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:clickable="true"
+                    android:focusable="false"
+                    android:fontFamily="@font/roboto_bold"
+                    android:letterSpacing="0.05"
+                    android:lineHeight="@dimen/_18sp"
+                    android:text="Aircraft Details"
+                    android:textAllCaps="false"
+                    android:textColor="@color/headingclr"
+                    android:textSize="@dimen/_16sp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <androidx.appcompat.widget.AppCompatEditText
+                    android:id="@+id/details"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:layout_marginTop="@dimen/_15dp"
+                    android:background="@drawable/rim_cardthree"
+                    android:clickable="true"
+                    android:drawableLeft="@drawable/rim_flight"
+                    android:drawablePadding="@dimen/_10dp"
+                    android:enabled="true"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:maxLength="10"
+                    android:focusable="true"
+                    android:fontFamily="@font/roboto_regular"
+                    android:lineHeight="@dimen/_18sp"
+                    android:paddingStart="@dimen/_10dp"
+                    android:text="XXX1234"
+                    android:textColor="@color/headercolor"
+                    android:textSize="@dimen/_16sp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="166dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent">
+
+
+                <TextView
+                    android:id="@+id/flightDetails"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:clickable="false"
+                    android:focusable="false"
+                    android:fontFamily="@font/roboto_bold"
+                    android:letterSpacing="0.05"
+                    android:lineHeight="@dimen/_18sp"
+                    android:text="Aircraft Details"
+                    android:textAllCaps="false"
+                    android:textColor="@color/headingclr"
+                    android:textSize="@dimen/_16sp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+
+                    />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/selectFlight"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:layout_marginBottom="@dimen/_16dp"
+                    android:background="@drawable/rim_smallcard_toogle"
+                    android:clickable="true"
+                    android:drawableLeft="@drawable/rim_cloud"
+                    android:drawablePadding="@dimen/_10dp"
+                    android:focusable="true"
+                    android:fontFamily="@font/roboto_regular"
+                    android:lineHeight="@dimen/_18sp"
+                    android:paddingStart="@dimen/_10dp"
+                    android:text="Select Flight"
+                    android:textAlignment="textStart"
+                    android:textAllCaps="false"
+                    android:textColor="@color/headercolor"
+                    android:textSize="@dimen/_16sp"
+                    app:layout_constraintBottom_toTopOf="@+id/from"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent" />
+
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/from"
+                    android:layout_width="0dp"
+                    android:layout_height="56dp"
+                    android:layout_marginTop="@dimen/_10dp"
+                    android:background="@drawable/rim_smallcard_toogle"
+                    android:clickable="true"
+                    android:drawableLeft="@drawable/rim_flightdown"
+                    android:drawablePadding="@dimen/_10dp"
+                    android:layout_marginEnd="@dimen/_8dp"
+                    android:focusable="true"
+                    android:fontFamily="@font/roboto_regular"
+                    android:lineHeight="@dimen/_18sp"
+                    android:paddingStart="@dimen/_10dp"
+                    android:text="From"
+                    android:textAlignment="textStart"
+                    android:textAllCaps="false"
+                    android:textColor="@color/headercolor"
+                    android:textSize="@dimen/_16sp"
+                    app:layout_constraintEnd_toStartOf="@+id/to"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent" />
+
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/to"
+                    android:layout_width="0dp"
+                    android:layout_height="56dp"
+                    android:layout_marginTop="@dimen/_10dp"
+                    android:background="@drawable/rim_smallcard_toogle"
+                    android:clickable="true"
+                    android:drawableLeft="@drawable/rim_flightdown"
+                    android:drawablePadding="@dimen/_10dp"
+                    android:focusable="true"
+                    android:layout_marginStart="@dimen/_8dp"
+                    android:fontFamily="@font/roboto_regular"
+                    android:lineHeight="@dimen/_18sp"
+                    android:paddingStart="@dimen/_10dp"
+                    android:text="To"
+                    android:textAlignment="textStart"
+                    android:textAllCaps="false"
+                    android:textColor="@color/headercolor"
+                    android:textSize="@dimen/_16sp"
+                    app:layout_constraintStart_toEndOf="@+id/from"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/buttonContainer"
+            android:layout_width="match_parent"
+            android:layout_height="88dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/continueBtn"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:background="@drawable/rim_cardsix"
+                android:clickable="true"
+                android:layout_marginStart="@dimen/_16dp"
+                android:layout_marginEnd="@dimen/_16dp"
+                android:focusable="true"
+                android:fontFamily="@font/roboto_medium"
+                android:letterSpacing="0.01"
+                android:lineHeight="@dimen/_17sp"
+                android:text="Continue"
+                android:textAllCaps="false"
+                android:textColor="@color/btntext"
+                android:textSize="@dimen/_15sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

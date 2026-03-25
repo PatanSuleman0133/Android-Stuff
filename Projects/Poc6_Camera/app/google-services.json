@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "274192180071",
+    "project_id": "poc6-8d0b9",
+    "storage_bucket": "poc6-8d0b9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:274192180071:android:b5435080da8ad71ab0c5c2",
+        "android_client_info": {
+          "package_name": "com.example.poc6_camera"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdAJrTNlWVimVklMV5o0wAQhcHYU9LocM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

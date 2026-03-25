@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Task1</string>
+    <string name="screen_1">Screen One</string>
+    <string name="screen_2">Screen Two</string>
+    <string name="screen_3">Screen Three</string>
+    <string name="nxt_btn">Next</string>
+    <string name="back_btn">Back</string>
+    <string name="start_btn">Start</string>
+    <string name="wlcom">Welcome</string>
+    <string name="heading">Demo Application</string>
+</resources>

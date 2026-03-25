@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Poc6_Camera</string>
+    <string name="capture">Capture</string>
+    <string name="cameraBtn">Camera</string>
+    <string name="navCam">Click the below button to navigate camera</string>
+    <string name="token_Failed">Fetching FCM token failed</string>
+    <string name="log_fcm_token">FCM Token</string>
+    <string name="fcm_fetch_failed">Fetching FCM token failed</string>
+    <string name="fcm_token_received">FCM Token received!</string>
+
+    <string name="photo_saved">Photo Saved!</string>
+    <string name="camera_permission_denied">Camera permission denied</string>
+    <string name="photo_capture_error">Error: %1$s</string>
+    <string name="file_prefix">camera_capture_</string>
+</resources>

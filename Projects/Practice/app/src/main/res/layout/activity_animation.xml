@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".animations.AnimationActivity">
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="148dp"
+        android:layout_marginEnd="76dp"
+        android:src="@mipmap/ic_launcher_round" />
+
+    <LinearLayout
+        android:id="@+id/linearLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2">
+
+            <Button
+                android:id="@+id/fade_in"
+                style="@style/AnimButtonStyle"
+                android:text="@string/fade_in" />
+
+            <Button
+                android:id="@+id/fade_out"
+                style="@style/AnimButtonStyle"
+                android:text="@string/fade_out" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2">
+
+            <Button
+                android:id="@+id/zoom_in"
+                style="@style/AnimButtonStyle"
+                android:text="@string/zoom_in" />
+
+            <Button
+                android:id="@+id/zoom_out"
+                style="@style/AnimButtonStyle"
+                android:text="@string/zoom_out" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2">
+
+            <Button
+                android:id="@+id/slide_down"
+                style="@style/AnimButtonStyle"
+                android:text="@string/slide_down" />
+
+            <Button
+                android:id="@+id/slide_up"
+                style="@style/AnimButtonStyle"
+                android:text="@string/slide_up" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2">
+
+            <Button
+                android:id="@+id/bounce"
+                style="@style/AnimButtonStyle"
+                android:text="@string/bounce" />
+
+            <Button
+                android:id="@+id/rotate"
+                style="@style/AnimButtonStyle"
+                android:text="@string/rotate" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

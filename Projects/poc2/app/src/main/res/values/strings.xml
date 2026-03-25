@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">poc2</string>
+    <string name="enter_mail">Enter Email</string>
+    <string name="enter_password">Enter Password</string>
+    <string name="login">Login</string>
+    <string name="sample_text">Sample</string>
+    <string name="don_have_account_signup">Don\'t have an account? Sign Up</string>
+    <string name="details_screen">Details</string>
+    <string name="item_screen">Items</string>
+    <string name="title">Title:-</string>
+    <string name="description">Description:-</string>
+</resources>

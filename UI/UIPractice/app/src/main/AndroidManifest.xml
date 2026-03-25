@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.UIPractice"
+        tools:targetApi="31">
+        <activity
+            android:name=".rim.recycler_Tab.adaptors.RIMpa3"
+            android:exported="false" />
+        <activity
+            android:name=".rim.RIMpa1"
+            android:exported="false" />
+        <activity
+            android:name=".colors_and_toogle.colorPa1"
+            android:exported="false" />
+        <activity
+            android:name=".practice.pa14"
+            android:exported="false" />
+        <activity
+            android:name=".practice.pa13"
+            android:exported="false" />
+        <activity
+            android:name=".components.map"
+            android:exported="false" />
+        <activity
+            android:name=".components.calender"
+            android:exported="false" />
+        <activity
+            android:name=".practice.pa12"
+            android:exported="false" />
+        <activity
+            android:name=".components.textcomponents"
+            android:exported="false" />
+        <activity
+            android:name=".practice.DragDrop"
+            android:exported="false" />
+        <activity
+            android:name=".practice.pa11"
+            android:exported="false" />
+        <activity
+            android:name=".practice.pa3"
+            android:exported="false" />
+        <activity
+            android:name=".practice.pa10"
+            android:exported="false" />
+        <activity
+            android:name=".practice.pa7"
+            android:exported="false" />
+        <activity
+            android:name=".practice.pa8"
+            android:exported="false" />
+        <activity
+            android:name=".practice.pa6"
+            android:exported="false" />
+        <activity
+            android:name=".practice.pa5"
+            android:exported="false" />
+        <activity
+            android:name=".practice.ScrollView"
+            android:exported="false" />
+        <activity
+            android:name=".practice.QRScanner"
+            android:exported="false" />
+        <activity
+            android:name=".practice.progress"
+            android:exported="false" />
+        <activity
+            android:name=".practice.pa9"
+            android:exported="false" />
+        <activity
+            android:name=".practice.pa4"
+            android:exported="false" />
+        <activity
+            android:name=".practice.pa2"
+            android:exported="false" />
+        <activity
+            android:name=".practice.pa1"
+            android:exported="false" />
+        <activity
+            android:name=".DrawlayoutEx"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".linearlayoutEx"
+            android:exported="false" />
+        <activity
+            android:name=".framelayoutEx"
+            android:exported="false" />
+        <activity
+            android:name=".ConstraintlayoutEx"
+            android:exported="false" />
+        <activity
+            android:name=".rim.RIMpa2"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

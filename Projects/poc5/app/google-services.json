@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "575421747943",
+    "project_id": "kotlin-pocs",
+    "storage_bucket": "kotlin-pocs.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:575421747943:android:4c0aff77e9c76867530842",
+        "android_client_info": {
+          "package_name": "com.example.poc5"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkSjiIyh6wP64Iilhh3yb9nb_-fFfll6U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

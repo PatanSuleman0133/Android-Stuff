@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".security.SecurityActivity">
+
+    <EditText
+        android:id="@+id/inputField"
+        android:layout_marginTop="50dp"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="@string/enter"
+        android:minHeight="48dp"
+        android:paddingVertical="8dp" />
+
+    <Button
+        android:id="@+id/saveButton"
+        style="@style/ButtonStyles"
+        android:text="@string/save_data" />
+
+    <Button
+        android:id="@+id/retrieveButton"
+        style="@style/ButtonStyles"
+        android:text="@string/get_data" />
+
+    <Button
+        android:id="@+id/deleteButton"
+        style="@style/ButtonStyles"
+        android:text="@string/delete_data" />
+
+    <TextView
+        android:id="@+id/resultText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/data_Appear"
+        android:textSize="18sp" />
+
+</LinearLayout>

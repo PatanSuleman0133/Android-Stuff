@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".practice.pa1">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/dark_green"
+        android:padding="20dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:id="@+id/back_icon"
+            android:alpha="0.80"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/back_arrow"
+            android:padding="1dp"
+            />
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Practice page"
+            android:alpha="0.80"
+            android:textSize="18dp"
+            android:letterSpacing="0.03"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/white"
+            android:layout_gravity="center"
+            android:textAllCaps="true"
+
+
+            />
+    </androidx.appcompat.widget.Toolbar>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/card_one"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/demoplate"
+        app:layout_constraintTop_toBottomOf="@+id/toolbar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:elevation="20dp"
+        android:padding="15dp"
+        android:layout_margin="15dp"
+        >
+
+        <ImageView
+            android:id="@+id/bank_image"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/bank"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            />
+
+        <TextView
+            android:id="@+id/card_one_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="this is bank card"
+            android:textAllCaps="true"
+            android:letterSpacing="0.02"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/system_accent1_900"
+            android:alpha="0.50"
+            android:layout_marginLeft="7sp"
+            app:layout_constraintStart_toEndOf="@+id/bank_image"
+            app:layout_constraintTop_toTopOf="parent"
+            />
+
+        <TextView
+            android:id="@+id/card_one_message"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="7dp"
+            android:alpha="0.60"
+            android:textSize="12sp"
+            android:lineHeight="20dp"
+            android:textColor="@android:color/system_accent1_700"
+            android:fontFamily="sans-serif"
+            android:lineSpacingExtra="7dp"
+            android:maxLines="2"
+            android:text="This is just a demo message to display.As two lines in card."
+            app:layout_constraintStart_toStartOf="@+id/card_one_title"
+            app:layout_constraintTop_toBottomOf="@+id/card_one_title"
+            app:layout_constraintEnd_toStartOf="@+id/card_one_call"
+            />
+
+        <TextView
+            android:id="@+id/card_one_call"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="call now"
+            android:textColor="@color/red"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textAllCaps="true"
+            android:alpha="0.690"
+            android:layout_marginLeft="15dp"
+            app:layout_constraintStart_toEndOf="@+id/card_one_message"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/card_two"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/demoplate"
+        app:layout_constraintTop_toBottomOf="@+id/card_one"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:elevation="20dp"
+        android:padding="15dp"
+        android:layout_margin="15dp"
+        >
+        <ImageView
+            android:id="@+id/gps_image"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/gps"
+            android:padding="1dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+        <TextView
+            android:id="@+id/card_two_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="this is gps card"
+            android:textAllCaps="true"
+            android:letterSpacing="0.02"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/system_accent1_900"
+            android:alpha="0.50"
+            android:layout_marginLeft="7sp"
+            app:layout_constraintStart_toEndOf="@+id/gps_image"
+            app:layout_constraintTop_toTopOf="parent"
+            />
+
+        <TextView
+            android:id="@+id/card_two_message"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="7dp"
+            android:alpha="0.60"
+            android:textSize="12sp"
+            android:lineHeight="20dp"
+            android:textColor="@android:color/system_accent1_700"
+            android:fontFamily="sans-serif"
+            android:lineSpacingExtra="7dp"
+            android:maxLines="2"
+            android:text="This is just a demo message to display.As two lines in card."
+            app:layout_constraintStart_toStartOf="@+id/card_two_title"
+            app:layout_constraintTop_toBottomOf="@+id/card_two_title"
+            app:layout_constraintEnd_toStartOf="@+id/card_two_call"
+            />
+
+        <TextView
+            android:id="@+id/card_two_call"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="start now"
+            android:textColor="@color/red"
+            android:clickable="true"
+            android:focusable="true"
+
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textAllCaps="true"
+            android:alpha="0.690"
+            android:layout_marginLeft="15dp"
+            app:layout_constraintStart_toEndOf="@+id/card_two_message"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/card_three"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/demoplate"
+        app:layout_constraintTop_toBottomOf="@+id/card_two"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:elevation="20dp"
+        android:padding="15dp"
+        android:layout_margin="15dp"
+        >
+
+        <ImageView
+            android:id="@+id/smily_image"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/smily"
+            android:padding="1dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            />
+
+        <TextView
+            android:id="@+id/card_three_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="this is bank card"
+            android:textAllCaps="true"
+            android:letterSpacing="0.02"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/system_accent1_900"
+            android:alpha="0.50"
+            android:layout_marginLeft="7sp"
+            app:layout_constraintStart_toEndOf="@+id/smily_image"
+            app:layout_constraintTop_toTopOf="parent"
+            />
+
+        <TextView
+            android:id="@+id/card_three_message"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="7dp"
+            android:alpha="0.60"
+            android:textSize="12sp"
+            android:lineHeight="20dp"
+            android:textColor="@android:color/system_accent1_700"
+            android:fontFamily="sans-serif"
+            android:lineSpacingExtra="7dp"
+            android:maxLines="2"
+            android:text="This is just a demo message to display.As two lines in card."
+            app:layout_constraintStart_toStartOf="@+id/card_three_title"
+            app:layout_constraintTop_toBottomOf="@+id/card_three_title"
+            app:layout_constraintEnd_toStartOf="@+id/card_three_call"
+            />
+
+        <TextView
+            android:id="@+id/card_three_call"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="write now"
+            android:textColor="@color/red"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textAllCaps="true"
+            android:alpha="0.690"
+            android:layout_marginLeft="15dp"
+            app:layout_constraintStart_toEndOf="@+id/card_three_message"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/card_four"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/demoplate"
+        android:elevation="20dp"
+        android:layout_margin="15dp"
+        android:padding="15dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/card_three"
+        >
+
+        <ImageView
+            android:id="@id/card_four_image"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/bank"
+            android:padding="1dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            />
+
+        <TextView
+            android:id="@+id/card_four_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="this is card four"
+            android:textAllCaps="true"
+            android:textSize="15dp"
+            android:textStyle="bold"
+            android:alpha="0.50"
+            android:layout_marginLeft="7sp"
+            android:textColor="@android:color/system_accent1_900"
+            android:letterSpacing="0.02"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/card_four_image"
+            />
+
+        <TextView
+            android:id="@+id/card_four_message"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:lineHeight="20dp"
+            android:lineSpacingExtra="7dp"
+            android:textSize="12sp"
+            android:maxLines="2"
+            android:alpha="0.60"
+            android:fontFamily="sans-serif"
+            android:textColor="@android:color/system_accent1_700"
+            android:text="This is just a demo message to display.As two lines in card."
+            android:layout_marginTop="7dp"
+            app:layout_constraintStart_toStartOf="@id/card_four_title"
+            app:layout_constraintTop_toBottomOf="@id/card_four_title"
+            app:layout_constraintEnd_toStartOf="@+id/card_four_call"
+
+            />
+
+        <TextView
+            android:id="@+id/card_four_call"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="write now"
+            android:textColor="@color/red"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textAllCaps="true"
+            android:alpha="0.690"
+            android:layout_marginLeft="15dp"
+            app:layout_constraintStart_toEndOf="@+id/card_four_message"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

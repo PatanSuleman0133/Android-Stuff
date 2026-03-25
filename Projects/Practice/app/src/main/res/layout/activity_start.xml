@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    tools:context=".StartActivity">
+
+    <Button
+        android:id="@+id/btn_types2"
+        android:backgroundTint="@color/light_salmon"
+        android:text="@string/btn_types_btn2"
+        style="@style/ButtonStyles" />
+
+    <Button
+        android:id="@+id/recycle_btn"
+        android:backgroundTint="@color/red"
+        android:text="@string/Recycler_btn"
+        style="@style/ButtonStyles" />
+
+    <Button
+        android:id="@+id/fragment_btn"
+        android:backgroundTint="@color/light_gray"
+        android:text="@string/Fragments_btn"
+        style="@style/ButtonStyles" />
+
+    <Button
+        android:id="@+id/buttom_tab_btn"
+        android:backgroundTint="@color/brown"
+        android:text="@string/buttom_tab_nav"
+        style="@style/ButtonStyles" />
+
+    <Button
+        android:id="@+id/draw_tab_btn"
+        android:backgroundTint="@color/gold"
+        android:text="@string/draw_tab_nav"
+        style="@style/ButtonStyles" />
+
+    <Button
+        android:id="@+id/tab_btn"
+        style="@style/ButtonStyles"
+        android:backgroundTint="@color/royal_blue"
+        android:text="@string/tab_nav" />
+
+    <Button
+        android:id="@+id/api_btn"
+        style="@style/ButtonStyles"
+        android:text="@string/btn_api"
+        android:textColor="@color/black"
+       />
+
+    <Button
+        android:id="@+id/toolbar_btn"
+        style="@style/ButtonStyles"
+        android:backgroundTint="@color/chocolate"
+        android:text="@string/toolbar" />
+    <Button
+        android:id="@+id/work_manager_btn"
+        style="@style/ButtonStyles"
+        android:backgroundTint="@color/dodger_blue"
+        android:text="@string/work_manager" />
+    <Button
+        android:id="@+id/firebase_auth_btn"
+        style="@style/ButtonStyles"
+        android:backgroundTint="@color/light_blue"
+        android:text="@string/firebase_auth" />
+    <Button
+        android:id="@+id/animation_btn"
+        style="@style/ButtonStyles"
+        android:backgroundTint="@color/olive"
+        android:text="@string/animation" />
+    <Button
+        android:id="@+id/camera_btn"
+        style="@style/ButtonStyles"
+        android:backgroundTint="@color/chocolate"
+        android:text="@string/camera" />
+    <Button
+        android:id="@+id/security_btn"
+        style="@style/ButtonStyles"
+        android:backgroundTint="@color/dark_violet"
+        android:text="@string/security_btn" />
+</LinearLayout>

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Kotlin Demo Application</string>
+    <string name="goodMorning">Good Morning</string>
+    <string name="my_name">Demo text</string>
+    <string name="screen_1">First Screen</string>
+    <string name="screen_2">Second Screen</string>
+    <string name="screen_3">Third Screen</string>
+    <string name="Submit_btn">Submit Button</string>
+</resources>

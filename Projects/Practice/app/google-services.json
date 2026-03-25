@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "317238256492",
+    "project_id": "practice-kotlin-c96d6",
+    "storage_bucket": "practice-kotlin-c96d6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:317238256492:android:0f577a1273758f99250949",
+        "android_client_info": {
+          "package_name": "com.example.practice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC63Jlm5fU9wIUN72_YU4OPJ-5Uwo6HJcg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

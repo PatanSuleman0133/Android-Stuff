@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".practice.pa4">
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/gift_card"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="gift card"
+        android:textAllCaps="true"
+        android:textStyle="bold"
+        android:textColor="@color/dark_green"
+        android:textSize="16.5sp"
+        android:letterSpacing="0.02"
+        android:layout_margin="20dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <CheckBox
+        android:id="@+id/checkbox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Use My Number"
+        android:textSize="15sp"
+        android:layout_marginTop="10dp"
+        android:clickable="true"
+        android:checked="false"
+        android:layout_marginLeft="15dp"
+        android:buttonTint="@color/red"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/first_name"
+        app:layout_constraintTop_toBottomOf="@+id/gift_card"
+
+        />
+
+    <androidx.appcompat.widget.AppCompatEditText
+        android:id="@+id/first_name"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@drawable/demoplate"
+        android:hint="Enter First Name"
+        android:drawableLeft="@drawable/contact"
+        android:drawablePadding="10dp"
+        android:paddingLeft="10dp"
+        android:textSize="18dp"
+        android:textColor="@color/black"
+        android:fontFamily="sans-serif"
+        android:elevation="6dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:layout_marginTop="10dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/last_name"
+        app:layout_constraintTop_toBottomOf="@+id/checkbox"
+
+        />
+
+    <androidx.appcompat.widget.AppCompatEditText
+        android:id="@+id/last_name"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@drawable/demoplate"
+        android:hint="Enter Last Name"
+        android:drawableLeft="@drawable/bank"
+        android:drawablePadding="10dp"
+        android:paddingLeft="10dp"
+        android:textSize="18dp"
+        android:textColor="@color/black"
+        android:layout_marginTop="15dp"
+        android:fontFamily="sans-serif"
+        android:elevation="6dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/mobile_number"
+        app:layout_constraintTop_toBottomOf="@+id/first_name"
+        />
+
+    <androidx.appcompat.widget.AppCompatEditText
+        android:id="@+id/mobile_number"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@drawable/demoplate"
+        android:hint="Enter Mobile Number"
+        android:drawableLeft="@android:drawable/sym_action_call"
+        android:drawableRight="@android:drawable/ic_menu_delete"
+        android:paddingRight="10dp"
+        android:inputType="phone"
+        android:maxLength="10"
+        android:digits="1234567890+"
+        android:drawablePadding="10dp"
+        android:paddingLeft="13dp"
+        android:textSize="18dp"
+        android:textColor="@color/black"
+        android:layout_marginTop="15dp"
+        android:fontFamily="sans-serif"
+        android:elevation="6dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/amount"
+        app:layout_constraintTop_toBottomOf="@+id/last_name"
+        />
+
+    <androidx.appcompat.widget.AppCompatEditText
+        android:id="@+id/amount"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@drawable/demoplate"
+        android:hint="Enter Amount On TopUp"
+        android:drawableLeft="@android:drawable/star_big_off"
+        android:drawablePadding="10dp"
+        android:paddingLeft="10dp"
+        android:textSize="18dp"
+        android:textColor="@color/black"
+        android:layout_marginTop="15dp"
+        android:fontFamily="sans-serif"
+        android:elevation="6dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/message"
+        app:layout_constraintTop_toBottomOf="@+id/mobile_number"
+        />
+
+    <androidx.appcompat.widget.AppCompatEditText
+        android:id="@+id/message"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@drawable/demoplate"
+        android:hint="Enter Message"
+        android:drawableLeft="@android:drawable/sym_action_chat"
+        android:drawablePadding="10dp"
+        android:paddingLeft="10dp"
+        android:textSize="18dp"
+        android:textColor="@color/black"
+        android:layout_marginTop="15dp"
+        android:fontFamily="sans-serif"
+        android:elevation="6dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/service"
+        app:layout_constraintTop_toBottomOf="@+id/amount"
+        />
+
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/service"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Services charges applicable"
+        android:textColor="@color/red"
+        android:layout_marginTop="10dp"
+        app:layout_constraintBottom_toTopOf="@id/card"
+        app:layout_constraintStart_toStartOf="@+id/message"
+        app:layout_constraintTop_toBottomOf="@+id/message"
+        android:drawableRight="@android:drawable/star_on"
+        android:drawablePadding="5dp"
+        android:gravity="center"
+        android:textSize="13dp"
+        android:alpha="0.80"
+        android:lineHeight="15dp"
+        android:letterSpacing="0.02"
+
+        />
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:layout_marginTop="10dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/service"
+        >
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/image_button"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:background="@drawable/circle"
+            android:src="@drawable/back_arrow"
+            android:layout_marginRight="20dp"
+            android:outlineSpotShadowColor="@color/red"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/recharge_now"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Recharge Now"
+            android:textColor="@color/black"
+            android:textSize="18sp"
+            android:layout_marginRight="30dp"
+            android:textStyle="normal"
+            android:letterSpacing="0.02"
+            android:alpha="0.70"
+            app:layout_constraintEnd_toStartOf="@id/image_button"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+
+            />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

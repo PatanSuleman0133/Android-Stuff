@@ -1,0 +1,1058 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".rim.recycler_Tab.adaptors.RIMpa3">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/mainCard"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="@color/transperant"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/header"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:background="@color/transperant"
+            app:layout_constraintBottom_toTopOf="@+id/card1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+
+            >
+
+            <ImageView
+                android:id="@+id/headerIcon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:clickable="true"
+                android:focusable="true"
+                android:src="@drawable/rim_threelines" />
+
+            <TextView
+                android:id="@+id/he"
+                android:layout_width="252dp"
+                android:layout_height="28dp"
+                android:layout_gravity="center_vertical"
+                android:layout_marginStart="35dp"
+                android:fontFamily="@font/roboto_regular"
+                android:gravity="center_vertical|start"
+                android:lineHeight="@dimen/_28sp"
+                android:text="Sales"
+                android:textColor="@color/headercolor"
+                android:textSize="@dimen/_22sp" />
+
+
+            <ImageView
+                android:id="@+id/headerIcon2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginEnd="15dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:src="@drawable/rim_user" />
+
+            <ImageView
+                android:id="@+id/headerIcon3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="end|center_vertical"
+                android:layout_marginEnd="15dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:src="@drawable/rim_flight" />
+
+
+        </androidx.appcompat.widget.Toolbar>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/card1"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:paddingStart="@dimen/_12dp"
+            android:paddingTop="@dimen/_8dp"
+            android:paddingEnd="@dimen/_12dp"
+            android:paddingBottom="@dimen/_8dp"
+            app:layout_constraintBottom_toTopOf="@+id/scrollCard"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/header">
+
+            <ImageView
+                android:id="@+id/image"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/rim_flightdown"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/et_eur"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+
+                />
+
+            <TextView
+                android:id="@+id/et_eur"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_10dp"
+                android:fontFamily="@font/roboto_medium"
+                android:lineHeight="@dimen/_20sp"
+                android:text="eur"
+                android:textAllCaps="true"
+                android:layout_marginEnd="@dimen/_10dp"
+                android:textColor="@color/primary"
+                android:textSize="@dimen/_18sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/image"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/et_lable"
+
+                />
+
+            <TextView
+                android:id="@+id/et_lable"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:background="@drawable/rim_smallcard_toogle"
+                android:fontFamily="@font/roboto_regular"
+                android:gravity="center_vertical"
+                android:lineHeight="@dimen/_22sp"
+                android:paddingStart="@dimen/_12dp"
+                android:text="Lable"
+                android:textAllCaps="false"
+                android:textSize="@dimen/_20sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/et_checkOut"
+                app:layout_constraintStart_toEndOf="@+id/et_eur"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/et_checkOut"
+                android:layout_width="105dp"
+                android:layout_height="56dp"
+                android:background="@drawable/rim_cardsix"
+                android:clickable="true"
+                android:focusable="true"
+                android:fontFamily="@font/roboto_medium"
+                android:gravity="center"
+                android:layout_marginStart="@dimen/_10dp"
+                android:letterSpacing="0.01"
+                android:lineHeight="@dimen/_17sp"
+                android:text="checkout"
+                android:textAllCaps="false"
+                android:textColor="@color/btntext"
+                android:textSize="@dimen/_15sp"
+                app:layout_constraintStart_toEndOf="@+id/et_lable"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/scrollCard"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@color/transperant"
+            app:layout_constraintBottom_toTopOf="@+id/scrolldownCard"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/card1">
+
+
+<!--            STATIC APPROACH-->
+<!--            <HorizontalScrollView-->
+<!--                android:id="@+id/scroll"-->
+<!--                android:layout_width="0dp"-->
+<!--                android:layout_height="48dp"-->
+<!--                android:background="@color/transperant"-->
+<!--                android:fillViewport="true"-->
+<!--                android:scrollbars="none"-->
+<!--                app:layout_constraintBottom_toBottomOf="parent"-->
+<!--                app:layout_constraintEnd_toEndOf="parent"-->
+<!--                app:layout_constraintStart_toStartOf="parent"-->
+<!--                app:layout_constraintTop_toTopOf="parent">-->
+
+<!--                <LinearLayout-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="match_parent"-->
+<!--                    android:background="@color/transperant"-->
+<!--                    android:orientation="horizontal">-->
+
+<!--                    <TextView-->
+<!--                        android:id="@+id/et_all"-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="match_parent"-->
+<!--                        android:clickable="true"-->
+<!--                        android:focusable="true"-->
+<!--                        android:fontFamily="@font/roboto_medium"-->
+<!--                        android:gravity="center"-->
+<!--                        android:lineHeight="@dimen/_18sp"-->
+<!--                        android:paddingStart="@dimen/_10dp"-->
+<!--                        android:paddingEnd="@dimen/_10dp"-->
+<!--                        android:text="All products"-->
+<!--                        android:textAllCaps="false"-->
+<!--                        android:textColor="@color/headercolor"-->
+<!--                        android:textSize="@dimen/_15sp"-->
+
+<!--                        />-->
+
+<!--                    <TextView-->
+<!--                        android:id="@+id/et_coldDrinks"-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="match_parent"-->
+<!--                        android:clickable="true"-->
+<!--                        android:focusable="true"-->
+<!--                        android:fontFamily="@font/roboto_medium"-->
+<!--                        android:gravity="center"-->
+<!--                        android:lineHeight="@dimen/_18sp"-->
+<!--                        android:paddingStart="@dimen/_10dp"-->
+<!--                        android:paddingEnd="@dimen/_10dp"-->
+<!--                        android:text="Cold drinks"-->
+<!--                        android:textAllCaps="false"-->
+<!--                        android:textColor="@color/headercolor"-->
+<!--                        android:textSize="@dimen/_15sp" />-->
+
+<!--                    <TextView-->
+<!--                        android:id="@+id/et_sandwish"-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="match_parent"-->
+<!--                        android:clickable="true"-->
+<!--                        android:focusable="true"-->
+<!--                        android:fontFamily="@font/roboto_medium"-->
+<!--                        android:gravity="center"-->
+<!--                        android:lineHeight="@dimen/_18sp"-->
+<!--                        android:paddingStart="@dimen/_10dp"-->
+<!--                        android:paddingEnd="@dimen/_10dp"-->
+<!--                        android:text="Sandwish"-->
+<!--                        android:textAllCaps="false"-->
+<!--                        android:textColor="@color/headercolor"-->
+<!--                        android:textSize="@dimen/_15sp" />-->
+
+<!--                    <TextView-->
+<!--                        android:id="@+id/et_crisps"-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="match_parent"-->
+<!--                        android:clickable="true"-->
+<!--                        android:focusable="true"-->
+<!--                        android:fontFamily="@font/roboto_medium"-->
+<!--                        android:gravity="center"-->
+<!--                        android:lineHeight="@dimen/_18sp"-->
+<!--                        android:paddingStart="@dimen/_10dp"-->
+<!--                        android:paddingEnd="@dimen/_10dp"-->
+<!--                        android:text="Crisps"-->
+<!--                        android:textAllCaps="false"-->
+<!--                        android:textColor="@color/headercolor"-->
+<!--                        android:textSize="@dimen/_15sp" />-->
+
+<!--                    <TextView-->
+<!--                        android:id="@+id/et_food"-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="match_parent"-->
+<!--                        android:clickable="true"-->
+<!--                        android:focusable="true"-->
+<!--                        android:fontFamily="@font/roboto_medium"-->
+<!--                        android:gravity="center"-->
+<!--                        android:lineHeight="@dimen/_18sp"-->
+<!--                        android:paddingStart="@dimen/_10dp"-->
+<!--                        android:paddingEnd="@dimen/_10dp"-->
+<!--                        android:text="Food"-->
+<!--                        android:textAllCaps="false"-->
+<!--                        android:textColor="@color/headercolor"-->
+<!--                        android:textSize="@dimen/_15sp" />-->
+
+<!--                    <TextView-->
+<!--                        android:id="@+id/et_breakFast"-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="match_parent"-->
+<!--                        android:clickable="true"-->
+<!--                        android:focusable="true"-->
+<!--                        android:fontFamily="@font/roboto_medium"-->
+<!--                        android:gravity="center"-->
+<!--                        android:lineHeight="@dimen/_18sp"-->
+<!--                        android:paddingStart="@dimen/_10dp"-->
+<!--                        android:paddingEnd="@dimen/_10dp"-->
+<!--                        android:text="Breakfast"-->
+<!--                        android:textAllCaps="false"-->
+<!--                        android:textColor="@color/headercolor"-->
+<!--                        android:textSize="@dimen/_15sp" />-->
+
+<!--                    <TextView-->
+<!--                        android:id="@+id/et_lunch"-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="match_parent"-->
+<!--                        android:clickable="true"-->
+<!--                        android:focusable="true"-->
+<!--                        android:fontFamily="@font/roboto_medium"-->
+<!--                        android:gravity="center"-->
+<!--                        android:lineHeight="@dimen/_18sp"-->
+<!--                        android:paddingStart="@dimen/_10dp"-->
+<!--                        android:paddingEnd="@dimen/_10dp"-->
+<!--                        android:text="Lunch"-->
+<!--                        android:textAllCaps="false"-->
+<!--                        android:textColor="@color/headercolor"-->
+<!--                        android:textSize="@dimen/_15sp" />-->
+
+<!--                    <TextView-->
+<!--                        android:id="@+id/et_dinner"-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="match_parent"-->
+<!--                        android:clickable="true"-->
+<!--                        android:focusable="true"-->
+<!--                        android:fontFamily="@font/roboto_medium"-->
+<!--                        android:gravity="center"-->
+<!--                        android:lineHeight="@dimen/_18sp"-->
+<!--                        android:paddingStart="@dimen/_10dp"-->
+<!--                        android:paddingEnd="@dimen/_10dp"-->
+<!--                        android:text="Dinner"-->
+<!--                        android:textAllCaps="false"-->
+<!--                        android:textColor="@color/headercolor"-->
+<!--                        android:textSize="@dimen/_15sp" />-->
+
+<!--                    <TextView-->
+<!--                        android:id="@+id/et_whisky"-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="match_parent"-->
+<!--                        android:clickable="true"-->
+<!--                        android:focusable="true"-->
+<!--                        android:fontFamily="@font/roboto_medium"-->
+<!--                        android:gravity="center"-->
+<!--                        android:lineHeight="@dimen/_18sp"-->
+<!--                        android:paddingStart="@dimen/_10dp"-->
+<!--                        android:paddingEnd="@dimen/_10dp"-->
+<!--                        android:text="Whisky"-->
+<!--                        android:textAllCaps="false"-->
+<!--                        android:textColor="@color/headercolor"-->
+<!--                        android:textSize="@dimen/_15sp" />-->
+
+<!--                    <TextView-->
+<!--                        android:id="@+id/et_vodka"-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="match_parent"-->
+<!--                        android:clickable="true"-->
+<!--                        android:focusable="true"-->
+<!--                        android:fontFamily="@font/roboto_medium"-->
+<!--                        android:gravity="center"-->
+<!--                        android:lineHeight="@dimen/_18sp"-->
+<!--                        android:paddingStart="@dimen/_10dp"-->
+<!--                        android:paddingEnd="@dimen/_10dp"-->
+<!--                        android:text="Vodka"-->
+<!--                        android:textAllCaps="false"-->
+<!--                        android:textColor="@color/headercolor"-->
+<!--                        android:textSize="@dimen/_15sp" />-->
+
+<!--                </LinearLayout>-->
+<!--            </HorizontalScrollView>-->
+
+
+
+
+<!--            DYNAMIC APPROACH-->
+<!--            Tab bar for slider headings-->
+            <com.google.android.material.tabs.TabLayout
+                xmlns:android="http://schemas.android.com/apk/res/android"
+                xmlns:app="http://schemas.android.com/apk/res-auto"
+                android:id="@+id/tabLayout"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@color/transperant"
+                app:tabTextAppearance="@style/CustomTabText"
+                app:tabMode="scrollable"
+                app:tabIndicatorColor="@color/primary"
+                app:tabIndicatorHeight="2dp"
+                app:tabTextColor="@color/headercolor"
+                app:tabSelectedTextColor="@color/primary"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/scrolldownCard"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:paddingTop="@dimen/_10dp"
+            android:paddingBottom="@dimen/_15dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/scrollCard">
+
+
+<!--            STATIC APPROACH-->
+
+<!--            <ScrollView-->
+<!--                android:id="@+id/scroll_view"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="0dp"-->
+<!--                app:layout_constraintBottom_toBottomOf="parent"-->
+<!--                app:layout_constraintEnd_toEndOf="parent"-->
+<!--                app:layout_constraintStart_toStartOf="parent"-->
+<!--                app:layout_constraintTop_toTopOf="parent">-->
+
+
+<!--&lt;!&ndash;                wholecontainer&ndash;&gt;-->
+<!--                <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                    android:id="@+id/container"-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    >-->
+<!--                    &lt;!&ndash;                    container1&ndash;&gt;-->
+<!--                    <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                        android:id="@+id/itemsContainer_1"-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        app:layout_constraintTop_toTopOf="parent"-->
+<!--                        app:layout_constraintStart_toStartOf="parent"-->
+<!--                        app:layout_constraintEnd_toEndOf="parent"-->
+<!--                        >-->
+
+<!--&lt;!&ndash;                        card1&ndash;&gt;-->
+<!--                        <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                            android:id="@+id/itemCard1"-->
+<!--                            android:layout_width="120dp"-->
+<!--                            android:layout_height="172dp"-->
+<!--                            android:background="@drawable/rim_cardone"-->
+<!--                            android:clickable="true"-->
+<!--                            android:focusable="true"-->
+<!--                            app:layout_constraintStart_toStartOf="parent"-->
+<!--                            app:layout_constraintTop_toTopOf="parent">-->
+
+<!--                            <ImageView-->
+<!--                                android:id="@+id/productImage"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="120dp"-->
+<!--                                android:adjustViewBounds="true"-->
+<!--                                android:src="@drawable/refer_with_hand"-->
+<!--                                app:layout_constraintEnd_toEndOf="parent"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productTitle"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_marginStart="@dimen/_10dp"-->
+<!--                                android:fontFamily="@font/roboto_medium"-->
+<!--                                android:lineHeight="@dimen/_18sp"-->
+<!--                                android:text="Thums Up"-->
+<!--                                android:textColor="@color/headingclr"-->
+<!--                                android:textSize="17sp"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toBottomOf="@+id/productImage" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productPrice"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:fontFamily="@font/roboto_regular"-->
+<!--                                android:lineHeight="@dimen/_16sp"-->
+<!--                                android:text="€2.30"-->
+<!--                                android:textColor="@color/headercolor"-->
+<!--                                android:textSize="@dimen/_15sp"-->
+<!--                                app:layout_constraintStart_toStartOf="@+id/productTitle"-->
+<!--                                app:layout_constraintTop_toBottomOf="@+id/productTitle" />-->
+
+<!--                        </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+<!--&lt;!&ndash;                        card2&ndash;&gt;-->
+<!--                        <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                            android:id="@+id/itemCard2"-->
+<!--                            android:layout_width="120dp"-->
+<!--                            android:layout_height="172dp"-->
+<!--                            android:background="@drawable/rim_cardone"-->
+<!--                            android:clickable="true"-->
+<!--                            android:focusable="true"-->
+<!--                            app:layout_constraintEnd_toStartOf="@+id/itemCard3"-->
+<!--                            app:layout_constraintStart_toEndOf="@+id/itemCard1"-->
+<!--                            app:layout_constraintTop_toTopOf="parent">-->
+
+<!--                            <ImageView-->
+<!--                                android:id="@+id/productImage2"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="120dp"-->
+<!--                                android:adjustViewBounds="true"-->
+<!--                                android:src="@drawable/refer_with_hand"-->
+<!--                                app:layout_constraintEnd_toEndOf="parent"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productTitle2"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_marginStart="@dimen/_10dp"-->
+<!--                                android:fontFamily="@font/roboto_medium"-->
+<!--                                android:lineHeight="@dimen/_18sp"-->
+<!--                                android:text="Thums Up"-->
+<!--                                android:textColor="@color/headingclr"-->
+<!--                                android:textSize="17sp"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toBottomOf="@+id/productImage2" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productPrice2"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:fontFamily="@font/roboto_regular"-->
+<!--                                android:lineHeight="@dimen/_16sp"-->
+<!--                                android:text="€2.30"-->
+<!--                                android:textColor="@color/headercolor"-->
+<!--                                android:textSize="@dimen/_15sp"-->
+<!--                                app:layout_constraintStart_toStartOf="@+id/productTitle2"-->
+<!--                                app:layout_constraintTop_toBottomOf="@+id/productTitle2" />-->
+
+<!--                        </androidx.constraintlayout.widget.ConstraintLayout>-->
+<!--&lt;!&ndash;                        card3&ndash;&gt;-->
+<!--                        <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                            android:id="@+id/itemCard3"-->
+<!--                            android:layout_width="120dp"-->
+<!--                            android:layout_height="172dp"-->
+<!--                            android:background="@drawable/rim_cardone"-->
+<!--                            android:clickable="true"-->
+<!--                            android:focusable="true"-->
+<!--                            app:layout_constraintEnd_toEndOf="parent"-->
+<!--                            app:layout_constraintTop_toTopOf="parent">-->
+
+<!--                            <ImageView-->
+<!--                                android:id="@+id/productImage3"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="120dp"-->
+<!--                                android:adjustViewBounds="true"-->
+<!--                                android:src="@drawable/refer_with_hand"-->
+<!--                                app:layout_constraintEnd_toEndOf="parent"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productTitle3"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_marginStart="@dimen/_10dp"-->
+<!--                                android:fontFamily="@font/roboto_medium"-->
+<!--                                android:lineHeight="@dimen/_18sp"-->
+<!--                                android:text="Thums Up"-->
+<!--                                android:textColor="@color/headingclr"-->
+<!--                                android:textSize="17sp"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toBottomOf="@+id/productImage3" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productPrice3"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:fontFamily="@font/roboto_regular"-->
+<!--                                android:lineHeight="@dimen/_16sp"-->
+<!--                                android:text="€2.30"-->
+<!--                                android:textColor="@color/headercolor"-->
+<!--                                android:textSize="@dimen/_15sp"-->
+<!--                                app:layout_constraintStart_toStartOf="@+id/productTitle3"-->
+<!--                                app:layout_constraintTop_toBottomOf="@+id/productTitle3" />-->
+
+<!--                        </androidx.constraintlayout.widget.ConstraintLayout>-->
+<!--                    </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+
+<!--&lt;!&ndash;                    container2&ndash;&gt;-->
+<!--                    <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                        android:id="@+id/itemsContainer_2"-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:layout_marginTop="@dimen/_10dp"-->
+<!--                        app:layout_constraintStart_toStartOf="parent"-->
+<!--                        app:layout_constraintEnd_toEndOf="parent"-->
+<!--                        app:layout_constraintTop_toBottomOf="@+id/itemsContainer_1"-->
+
+<!--                        >-->
+
+<!--&lt;!&ndash;                        card1&ndash;&gt;-->
+<!--                        <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                            android:id="@+id/itemCard4"-->
+<!--                            android:layout_width="120dp"-->
+<!--                            android:layout_height="172dp"-->
+<!--                            android:background="@drawable/rim_cardone"-->
+<!--                            android:clickable="true"-->
+<!--                            android:focusable="true"-->
+<!--                            app:layout_constraintStart_toStartOf="parent"-->
+<!--                            app:layout_constraintTop_toTopOf="parent">-->
+
+<!--                            <ImageView-->
+<!--                                android:id="@+id/productImage4"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="120dp"-->
+<!--                                android:adjustViewBounds="true"-->
+<!--                                android:src="@drawable/refer_with_hand"-->
+<!--                                app:layout_constraintEnd_toEndOf="parent"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productTitle4"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_marginStart="@dimen/_10dp"-->
+<!--                                android:fontFamily="@font/roboto_medium"-->
+<!--                                android:lineHeight="@dimen/_18sp"-->
+<!--                                android:text="Thums Up"-->
+<!--                                android:textColor="@color/headingclr"-->
+<!--                                android:textSize="17sp"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toBottomOf="@+id/productImage4" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productPrice4"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:fontFamily="@font/roboto_regular"-->
+<!--                                android:lineHeight="@dimen/_16sp"-->
+<!--                                android:text="€2.30"-->
+<!--                                android:textColor="@color/headercolor"-->
+<!--                                android:textSize="@dimen/_15sp"-->
+<!--                                app:layout_constraintStart_toStartOf="@+id/productTitle4"-->
+<!--                                app:layout_constraintTop_toBottomOf="@+id/productTitle4" />-->
+
+<!--                        </androidx.constraintlayout.widget.ConstraintLayout>-->
+<!--&lt;!&ndash;                        card2&ndash;&gt;-->
+<!--                        <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                            android:id="@+id/itemCard5"-->
+<!--                            android:layout_width="120dp"-->
+<!--                            android:layout_height="172dp"-->
+<!--                            android:background="@drawable/rim_cardone"-->
+<!--                            android:clickable="true"-->
+<!--                            android:focusable="true"-->
+<!--                            app:layout_constraintEnd_toStartOf="@+id/itemCard6"-->
+<!--                            app:layout_constraintStart_toEndOf="@+id/itemCard4"-->
+<!--                            app:layout_constraintTop_toTopOf="parent">-->
+
+<!--                            <ImageView-->
+<!--                                android:id="@+id/productImage5"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="120dp"-->
+<!--                                android:adjustViewBounds="true"-->
+<!--                                android:src="@drawable/refer_with_hand"-->
+<!--                                app:layout_constraintEnd_toEndOf="parent"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productTitle5"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_marginStart="@dimen/_10dp"-->
+<!--                                android:fontFamily="@font/roboto_medium"-->
+<!--                                android:lineHeight="@dimen/_18sp"-->
+<!--                                android:text="Thums Up"-->
+<!--                                android:textColor="@color/headingclr"-->
+<!--                                android:textSize="17sp"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toBottomOf="@+id/productImage5" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productPrice5"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:fontFamily="@font/roboto_regular"-->
+<!--                                android:lineHeight="@dimen/_16sp"-->
+<!--                                android:text="€2.30"-->
+<!--                                android:textColor="@color/headercolor"-->
+<!--                                android:textSize="@dimen/_15sp"-->
+<!--                                app:layout_constraintStart_toStartOf="@+id/productTitle5"-->
+<!--                                app:layout_constraintTop_toBottomOf="@+id/productTitle5" />-->
+
+<!--                        </androidx.constraintlayout.widget.ConstraintLayout>-->
+<!--&lt;!&ndash;                        card3&ndash;&gt;-->
+<!--                        <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                            android:id="@+id/itemCard6"-->
+<!--                            android:layout_width="120dp"-->
+<!--                            android:layout_height="172dp"-->
+<!--                            android:background="@drawable/rim_cardone"-->
+<!--                            android:clickable="true"-->
+<!--                            android:focusable="true"-->
+<!--                            app:layout_constraintEnd_toEndOf="parent"-->
+<!--                            app:layout_constraintTop_toTopOf="parent">-->
+
+<!--                            <ImageView-->
+<!--                                android:id="@+id/productImage6"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="120dp"-->
+<!--                                android:adjustViewBounds="true"-->
+<!--                                android:src="@drawable/refer_with_hand"-->
+<!--                                app:layout_constraintEnd_toEndOf="parent"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productTitle6"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_marginStart="@dimen/_10dp"-->
+<!--                                android:fontFamily="@font/roboto_medium"-->
+<!--                                android:lineHeight="@dimen/_18sp"-->
+<!--                                android:text="Thums Up"-->
+<!--                                android:textColor="@color/headingclr"-->
+<!--                                android:textSize="17sp"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toBottomOf="@+id/productImage6" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productPrice6"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:fontFamily="@font/roboto_regular"-->
+<!--                                android:lineHeight="@dimen/_16sp"-->
+<!--                                android:text="€2.30"-->
+<!--                                android:textColor="@color/headercolor"-->
+<!--                                android:textSize="@dimen/_15sp"-->
+<!--                                app:layout_constraintStart_toStartOf="@+id/productTitle6"-->
+<!--                                app:layout_constraintTop_toBottomOf="@+id/productTitle6" />-->
+
+<!--                        </androidx.constraintlayout.widget.ConstraintLayout>-->
+<!--                    </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+
+
+<!--                    &lt;!&ndash;                    container3&ndash;&gt;-->
+<!--                    <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                        android:id="@+id/itemsContainer_3"-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:layout_marginTop="@dimen/_10dp"-->
+<!--                        app:layout_constraintStart_toStartOf="parent"-->
+<!--                        app:layout_constraintEnd_toEndOf="parent"-->
+<!--                        app:layout_constraintTop_toBottomOf="@+id/itemsContainer_2"-->
+
+<!--                        >-->
+<!--&lt;!&ndash;                        card1&ndash;&gt;-->
+<!--                        <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                            android:id="@+id/itemCard7"-->
+<!--                            android:layout_width="120dp"-->
+<!--                            android:layout_height="172dp"-->
+<!--                            android:background="@drawable/rim_cardone"-->
+<!--                            android:clickable="true"-->
+<!--                            android:focusable="true"-->
+<!--                            app:layout_constraintStart_toStartOf="parent"-->
+<!--                            app:layout_constraintTop_toTopOf="parent">-->
+
+<!--                            <ImageView-->
+<!--                                android:id="@+id/productImage7"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="120dp"-->
+<!--                                android:adjustViewBounds="true"-->
+<!--                                android:src="@drawable/refer_with_hand"-->
+<!--                                app:layout_constraintEnd_toEndOf="parent"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productTitle7"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_marginStart="@dimen/_10dp"-->
+<!--                                android:fontFamily="@font/roboto_medium"-->
+<!--                                android:lineHeight="@dimen/_18sp"-->
+<!--                                android:text="Thums Up"-->
+<!--                                android:textColor="@color/headingclr"-->
+<!--                                android:textSize="17sp"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toBottomOf="@+id/productImage7" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productPrice7"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:fontFamily="@font/roboto_regular"-->
+<!--                                android:lineHeight="@dimen/_16sp"-->
+<!--                                android:text="€2.30"-->
+<!--                                android:textColor="@color/headercolor"-->
+<!--                                android:textSize="@dimen/_15sp"-->
+<!--                                app:layout_constraintStart_toStartOf="@+id/productTitle7"-->
+<!--                                app:layout_constraintTop_toBottomOf="@+id/productTitle7" />-->
+
+<!--                        </androidx.constraintlayout.widget.ConstraintLayout>-->
+<!--&lt;!&ndash;                        card2&ndash;&gt;-->
+<!--                        <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                            android:id="@+id/itemCard8"-->
+<!--                            android:layout_width="120dp"-->
+<!--                            android:layout_height="172dp"-->
+<!--                            android:background="@drawable/rim_cardone"-->
+<!--                            android:clickable="true"-->
+<!--                            android:focusable="true"-->
+<!--                            app:layout_constraintEnd_toStartOf="@+id/itemCard9"-->
+<!--                            app:layout_constraintStart_toEndOf="@+id/itemCard7"-->
+<!--                            app:layout_constraintTop_toTopOf="parent">-->
+
+<!--                            <ImageView-->
+<!--                                android:id="@+id/productImage8"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="120dp"-->
+<!--                                android:adjustViewBounds="true"-->
+<!--                                android:src="@drawable/refer_with_hand"-->
+<!--                                app:layout_constraintEnd_toEndOf="parent"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productTitle8"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_marginStart="@dimen/_10dp"-->
+<!--                                android:fontFamily="@font/roboto_medium"-->
+<!--                                android:lineHeight="@dimen/_18sp"-->
+<!--                                android:text="Thums Up"-->
+<!--                                android:textColor="@color/headingclr"-->
+<!--                                android:textSize="17sp"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toBottomOf="@+id/productImage8" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productPrice8"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:fontFamily="@font/roboto_regular"-->
+<!--                                android:lineHeight="@dimen/_16sp"-->
+<!--                                android:text="€2.30"-->
+<!--                                android:textColor="@color/headercolor"-->
+<!--                                android:textSize="@dimen/_15sp"-->
+<!--                                app:layout_constraintStart_toStartOf="@+id/productTitle8"-->
+<!--                                app:layout_constraintTop_toBottomOf="@+id/productTitle8" />-->
+
+<!--                        </androidx.constraintlayout.widget.ConstraintLayout>-->
+<!--&lt;!&ndash;                        card3&ndash;&gt;-->
+<!--                        <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                            android:id="@+id/itemCard9"-->
+<!--                            android:layout_width="120dp"-->
+<!--                            android:layout_height="172dp"-->
+<!--                            android:background="@drawable/rim_cardone"-->
+<!--                            android:clickable="true"-->
+<!--                            android:focusable="true"-->
+<!--                            app:layout_constraintEnd_toEndOf="parent"-->
+<!--                            app:layout_constraintTop_toTopOf="parent">-->
+
+<!--                            <ImageView-->
+<!--                                android:id="@+id/productImage9"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="120dp"-->
+<!--                                android:adjustViewBounds="true"-->
+<!--                                android:src="@drawable/refer_with_hand"-->
+<!--                                app:layout_constraintEnd_toEndOf="parent"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productTitle9"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_marginStart="@dimen/_10dp"-->
+<!--                                android:fontFamily="@font/roboto_medium"-->
+<!--                                android:lineHeight="@dimen/_18sp"-->
+<!--                                android:text="Thums Up"-->
+<!--                                android:textColor="@color/headingclr"-->
+<!--                                android:textSize="17sp"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toBottomOf="@+id/productImage9" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productPrice9"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:fontFamily="@font/roboto_regular"-->
+<!--                                android:lineHeight="@dimen/_16sp"-->
+<!--                                android:text="€2.30"-->
+<!--                                android:textColor="@color/headercolor"-->
+<!--                                android:textSize="@dimen/_15sp"-->
+<!--                                app:layout_constraintStart_toStartOf="@+id/productTitle9"-->
+<!--                                app:layout_constraintTop_toBottomOf="@+id/productTitle9" />-->
+
+<!--                        </androidx.constraintlayout.widget.ConstraintLayout>-->
+<!--                    </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+
+<!--                    &lt;!&ndash;                    container4&ndash;&gt;-->
+<!--                    <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                        android:id="@+id/itemsContainer_4"-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:layout_marginTop="@dimen/_10dp"-->
+<!--                        app:layout_constraintStart_toStartOf="parent"-->
+<!--                        app:layout_constraintEnd_toEndOf="parent"-->
+<!--                        app:layout_constraintTop_toBottomOf="@+id/itemsContainer_3"-->
+
+<!--                        >-->
+<!--&lt;!&ndash;                        card1&ndash;&gt;-->
+<!--                        <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                            android:id="@+id/itemCard10"-->
+<!--                            android:layout_width="120dp"-->
+<!--                            android:layout_height="172dp"-->
+<!--                            android:background="@drawable/rim_cardone"-->
+<!--                            android:clickable="true"-->
+<!--                            android:focusable="true"-->
+<!--                            app:layout_constraintStart_toStartOf="parent"-->
+<!--                            app:layout_constraintTop_toTopOf="parent">-->
+
+<!--                            <ImageView-->
+<!--                                android:id="@+id/productImage10"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="120dp"-->
+<!--                                android:adjustViewBounds="true"-->
+<!--                                android:src="@drawable/refer_with_hand"-->
+<!--                                app:layout_constraintEnd_toEndOf="parent"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productTitle10"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_marginStart="@dimen/_10dp"-->
+<!--                                android:fontFamily="@font/roboto_medium"-->
+<!--                                android:lineHeight="@dimen/_18sp"-->
+<!--                                android:text="Thums Up"-->
+<!--                                android:textColor="@color/headingclr"-->
+<!--                                android:textSize="17sp"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toBottomOf="@+id/productImage10" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productPrice10"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:fontFamily="@font/roboto_regular"-->
+<!--                                android:lineHeight="@dimen/_16sp"-->
+<!--                                android:text="€2.30"-->
+<!--                                android:textColor="@color/headercolor"-->
+<!--                                android:textSize="@dimen/_15sp"-->
+<!--                                app:layout_constraintStart_toStartOf="@+id/productTitle10"-->
+<!--                                app:layout_constraintTop_toBottomOf="@+id/productTitle10" />-->
+
+<!--                        </androidx.constraintlayout.widget.ConstraintLayout>-->
+<!--&lt;!&ndash;                        card2&ndash;&gt;-->
+<!--                        <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                            android:id="@+id/itemCard11"-->
+<!--                            android:layout_width="120dp"-->
+<!--                            android:layout_height="172dp"-->
+<!--                            android:background="@drawable/rim_cardone"-->
+<!--                            android:clickable="true"-->
+<!--                            android:focusable="true"-->
+<!--                            app:layout_constraintEnd_toStartOf="@+id/itemCard12"-->
+<!--                            app:layout_constraintStart_toEndOf="@+id/itemCard10"-->
+<!--                            app:layout_constraintTop_toTopOf="parent">-->
+
+<!--                            <ImageView-->
+<!--                                android:id="@+id/productImage11"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="120dp"-->
+<!--                                android:adjustViewBounds="true"-->
+<!--                                android:src="@drawable/refer_with_hand"-->
+<!--                                app:layout_constraintEnd_toEndOf="parent"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productTitle11"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_marginStart="@dimen/_10dp"-->
+<!--                                android:fontFamily="@font/roboto_medium"-->
+<!--                                android:lineHeight="@dimen/_18sp"-->
+<!--                                android:text="Thums Up"-->
+<!--                                android:textColor="@color/headingclr"-->
+<!--                                android:textSize="17sp"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toBottomOf="@+id/productImage11" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productPrice11"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:fontFamily="@font/roboto_regular"-->
+<!--                                android:lineHeight="@dimen/_16sp"-->
+<!--                                android:text="€2.30"-->
+<!--                                android:textColor="@color/headercolor"-->
+<!--                                android:textSize="@dimen/_15sp"-->
+<!--                                app:layout_constraintStart_toStartOf="@+id/productTitle11"-->
+<!--                                app:layout_constraintTop_toBottomOf="@+id/productTitle11" />-->
+
+<!--                        </androidx.constraintlayout.widget.ConstraintLayout>-->
+<!--&lt;!&ndash;                        card3&ndash;&gt;-->
+<!--                        <androidx.constraintlayout.widget.ConstraintLayout-->
+<!--                            android:id="@+id/itemCard12"-->
+<!--                            android:layout_width="120dp"-->
+<!--                            android:layout_height="172dp"-->
+<!--                            android:background="@drawable/rim_cardone"-->
+<!--                            android:clickable="true"-->
+<!--                            android:focusable="true"-->
+<!--                            app:layout_constraintEnd_toEndOf="parent"-->
+<!--                            app:layout_constraintTop_toTopOf="parent">-->
+
+<!--                            <ImageView-->
+<!--                                android:id="@+id/productImage12"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="120dp"-->
+<!--                                android:adjustViewBounds="true"-->
+<!--                                android:src="@drawable/refer_with_hand"-->
+<!--                                app:layout_constraintEnd_toEndOf="parent"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productTitle12"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_marginStart="@dimen/_10dp"-->
+<!--                                android:fontFamily="@font/roboto_medium"-->
+<!--                                android:lineHeight="@dimen/_18sp"-->
+<!--                                android:text="Thums Up"-->
+<!--                                android:textColor="@color/headingclr"-->
+<!--                                android:textSize="17sp"-->
+<!--                                app:layout_constraintStart_toStartOf="parent"-->
+<!--                                app:layout_constraintTop_toBottomOf="@+id/productImage12" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productPrice12"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:fontFamily="@font/roboto_regular"-->
+<!--                                android:lineHeight="@dimen/_16sp"-->
+<!--                                android:text="€2.30"-->
+<!--                                android:textColor="@color/headercolor"-->
+<!--                                android:textSize="@dimen/_15sp"-->
+<!--                                app:layout_constraintStart_toStartOf="@+id/productTitle12"-->
+<!--                                app:layout_constraintTop_toBottomOf="@+id/productTitle12" />-->
+<!--                        </androidx.constraintlayout.widget.ConstraintLayout>-->
+<!--                    </androidx.constraintlayout.widget.ConstraintLayout>-->
+<!--                    -->
+<!--                </androidx.constraintlayout.widget.ConstraintLayout>-->
+<!--            </ScrollView>-->
+<!--            -->
+
+
+
+<!--            STATIC APPROACH -->
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerView"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+
+                />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Poc8_Security_Testcases</string>
+    <string name="Login">Login</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="home">Home</string>
+    <string name="email_id">Email Id :</string>
+    <string name="password_id">Password :</string>
+    <string name="logout">Logout</string>
+    <string name="enter_both_email_password">Please enter email and password</string>
+    <string name="password_length_error">Password must be at least 6 characters long</string>
+    <string name="enter_valid_email">Enter a valid email</string>
+    <string name="login_success">Successfully stored the credentials</string>
+    <string name="no_email">No Email Found</string>
+    <string name="no_password">No Password Found</string>
+</resources>

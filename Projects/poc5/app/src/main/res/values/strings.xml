@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">poc5</string>
+    <string name="enter_mail">Enter Email</string>
+    <string name="enter_password">Enter Password</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="logout">Logout</string>
+    <string name="home">Welcome to Home Screen</string>
+    <string name="sample_text">Sample</string>
+    <string name="don_have_account_signup">Don\'t have an account? Sign Up</string>
+    <string name="have_account_login">Already have an account? Login</string>
+    <string name="crashbtn">Crash Test</string>
+</resources>

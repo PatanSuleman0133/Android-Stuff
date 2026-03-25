@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".practice.pa13">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/popup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/demoplate"
+        android:elevation="6dp"
+        android:outlineSpotShadowColor="@color/pink"
+        android:outlineAmbientShadowColor="@color/pink"
+        android:paddingLeft="15dp"
+        android:paddingRight="15dp"
+        android:paddingBottom="25dp"
+        android:paddingTop="20dp"
+        android:layout_marginEnd="15dp"
+        android:layout_marginStart="15dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        >
+
+        <TextView
+            android:id="@+id/resendSms"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Resend SMS to:"
+            android:textColor="@color/pink"
+            android:textAllCaps="false"
+            android:textSize="20sp"
+            android:lineHeight="21sp"
+            android:fontFamily="@font/gotham_rounded_book"
+            android:textStyle="bold"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintBottom_toTopOf="@+id/checkBox1"
+            />
+
+        <CheckBox
+            android:id="@+id/checkBox1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:buttonTint="@color/pink"
+            android:checked="true"
+            android:fontFamily="@font/proximanova_regular"
+            android:text="All"
+            android:layout_marginTop="10dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/resendSms"
+            app:layout_constraintBottom_toTopOf="@+id/checkBox2"
+            />
+
+        <CheckBox
+            android:id="@+id/checkBox2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:buttonTint="@color/pink"
+            android:checked="false"
+            android:fontFamily="@font/proximanova_regular"
+            android:text="Agent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/checkBox1"
+            app:layout_constraintBottom_toTopOf="@+id/chechBox3"
+            />
+
+        <CheckBox
+            android:id="@+id/chechBox3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:buttonTint="@color/pink"
+            android:checked="false"
+            android:fontFamily="@font/proximanova_regular"
+            android:text="Customer/Subscriber"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/checkBox2"
+            app:layout_constraintBottom_toTopOf="@+id/buttonCard"
+
+            />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/buttonCard"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/chechBox3"
+            >
+            <TextView
+                android:id="@+id/okBtn"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:text="Ok"
+                android:textSize="20sp"
+                android:lineHeight="20sp"
+                android:gravity="center"
+                android:fontFamily="@font/proximanova_regular"
+                android:textColor="@color/white"
+                android:background="@drawable/pinkplate"
+                android:layout_marginEnd="5dp"
+                android:clickable="true"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/cancleBtn"
+
+                />
+
+            <TextView
+                android:id="@+id/cancleBtn"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:text="Cancle"
+                android:lineHeight="20sp"
+                android:textSize="20sp"
+                android:gravity="center"
+                android:fontFamily="@font/proximanova_regular"
+                android:layout_marginStart="5dp"
+                android:textColor="@color/pink"
+                android:background="@drawable/whiteplate"
+                android:clickable="true"
+                app:layout_constraintStart_toEndOf="@+id/okBtn"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

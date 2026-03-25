@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">poc3</string>
+    <string name="adduser">Add User Data</string>
+    <string name="user_name">Enter User Name</string>
+    <string name="user_email">Enter User Email</string>
+    <string name="add_user">Add</string>
+    <string name="view_all">View All Users</string>
+    <string name="name">Name:</string>
+    <string name="email">Email Address:</string>
+</resources>
